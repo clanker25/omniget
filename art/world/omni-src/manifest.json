@@ -1,0 +1,12 @@
+{
+  "default_fps": 8,
+  "anims": {
+    "omni/walk":  { "fps": 20, "loop": true, "pivot": [24, 60] },
+    "omni/idle":  { "fps": 6,  "loop": true, "pivot": [24, 60] },
+    "omni/wave":  { "fps": 20, "loop": true, "pivot": [24, 60] },
+    "omni/talk":  { "fps": 8,  "loop": true, "pivot": [24, 60] },
+    "omni/sit":   { "fps": 7,  "loop": true, "pivot": [24, 60] },
+    "omni/work":  { "fps": 20, "loop": false, "pivot": [24, 60] },
+    "omni/sleep": { "fps": 3,  "loop": true, "pivot": [24, 60] }
+  }
+}
