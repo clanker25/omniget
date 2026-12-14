@@ -1,0 +1,94 @@
+name: Bug report
+description: Report a problem with installation, updates, accessibility or another task
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Remove names, account details, private links, file paths, cookies and tokens from text and screenshots. Keep diagnostic archives private.
+
+        Report security problems privately through the [security policy](https://github.com/tonhowtf/omniget/security/policy).
+
+  - type: input
+    id: version
+    attributes:
+      label: OmniGet version
+      description: Open **About & community › About**. If the app will not open, give the installer filename. For the CLI, run `omniget-cli --version`.
+      placeholder: "1.0.3"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux (AppImage)
+        - Linux (Flatpak)
+        - Linux (other)
+    validations:
+      required: true
+
+  - type: input
+    id: installation
+    attributes:
+      label: Installation or update
+      description: Give your system version, processor, package or install method, and previous OmniGet version if upgrading.
+      placeholder: "Windows 11, x64, setup.exe, upgrading from 1.0.2"
+
+  - type: input
+    id: platform
+    attributes:
+      label: Platform / site that failed
+      description: Give the site or service name. Omit private URLs.
+      placeholder: "YouTube"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the last action that worked, what happened next and the exact error if there was one.
+      placeholder: |
+        1. Open the installer.
+        2. Choose an upgrade option.
+        3. Describe the result.
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: false
+
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility or translation
+      description: Give the app language and control name. For keyboard or screen reader issues, include the keys pressed, reader and version, where focus moved and what you heard or expected.
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error excerpt
+      description: Paste only the relevant lines after removing personal data and credentials. For a failed download, check Details in Downloads.
+      render: shell
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and this hasn't been reported yet
+          required: true
+        - label: I tried the latest release or its installer
+          required: true
