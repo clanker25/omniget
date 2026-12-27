@@ -1,0 +1,19 @@
+{
+  "extends": "$app/tsconfig",
+  "include": ["src", "vite.config.js"],
+  "compilerOptions": {
+    "allowJs": false,
+    "checkJs": false,
+    "esModuleInterop": false,
+    "forceConsistentCasingInFileNames": false,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "strict": false,
+    "moduleResolution": "bundler",
+    "paths": {
+      "$lib": ["./src/lib"],
+      "$lib/*": ["./src/lib/*"]
+    }
+  }
+}
